@@ -1,5 +1,6 @@
 :root {
   --vert: #0f7a4a;
+  --degrade: linear-gradient(135deg, #07452b, #12824f);
   --texte: #1f2933;
   --gris: #5f6b76;
   --fond: #f6f8f7;
@@ -14,7 +15,7 @@ body {
   line-height: 1.65;
 }
 header {
-  background: var(--vert);
+  background: var(--degrade);
   color: #fff;
   padding: 2rem 1.25rem 1.5rem;
 }
